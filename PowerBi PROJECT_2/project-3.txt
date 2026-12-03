@@ -1,0 +1,65 @@
+This project is based on sales data analysis using Power BI, where I worked on multiple tables and created a complete data model for analysis.
+
+→ First, I imported all required datasets such as Sales_Fact, Returns_Fact, Customer_Dim, Product_Dim, Date_Dim, and Region_Dim into Power BI.
+
+→ After loading the data, I created relationships between the tables. This helped in connecting fact table with dimension tables properly and allowed accurate analysis across different fields like customer, product, region, and date.
+
+→ Then, I created calculated columns:
+
+* Profit column using SalesAmount - Cost
+* Return Flag column to identify whether the product is returned or not
+* Customer Full Name by combining First Name and Last Name
+
+→ Next, I created important DAX measures:
+
+* Total Sales using SUM
+* Total Cost
+* Total Profit (Sales - Cost)
+* Return Rate using DIVIDE function
+* Average Sale based on total sales and transactions
+
+→ I also created a dedicated Measure Table to organize all DAX measures in one place for better management.
+
+
+→ To understand filter behavior, I used:
+
+* CALCULATE function to modify filter context
+* ALL function to remove filters
+* FILTER function to apply custom conditions
+
+→ I applied different DAX functions in the project like:
+
+* SUM, AVERAGE, MAX for calculations
+* IF and SWITCH for conditional logic
+* DISTINCTCOUNT for counting unique values
+* CONCATENATE for text operations
+* YEAR and MONTH for date analysis
+
+→ For time intelligence analysis, I used:
+
+* TOTALYTD for Year-to-Date calculation
+* SAMEPERIODLASTYEAR for comparing previous year data
+* Running total using CALCULATE and DATESBETWEEN
+
+→ Finally, I created a Matrix visual to display the data.
+The matrix shows analysis based on:
+
+* Region
+* Product Category
+* Customer Segment
+* Year and Month
+
+→ This matrix helps to compare sales performance across different dimensions in a structured format like a pivot table.
+
+→ Overall, this project helped me understand:
+
+* Data modeling
+* DAX calculations
+* Filter context
+* Time-based analysis
+* Data visualization using Matrix
+
+→ I also tried to use Quick Measures for Year-over-Year growth and previous month comparison, but it was not working properly due to date-related configuration.
+
+IMPORTANT NOTE:
+QUICK MEASURE (YEAR-OVER-YEAR AND PREVIOUS MONTH) IS NOT WORKING IN MY PROJECT DUE TO DATE TABLE ISSUE.
